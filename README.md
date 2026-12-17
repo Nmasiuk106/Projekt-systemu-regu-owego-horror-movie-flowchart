@@ -1,6 +1,6 @@
 # Which Horror Movie should you be watching? — expert system (CLIPS + Python)
 
-**Authors:** _<imię i nazwisko / names here>_
+Artsem Kisel 164828 Mikita Masiuk 163451 
 
 ## Versions
 - Python 3.12 (tkinter required; on Debian/Ubuntu: `apt install python3-tk`)
