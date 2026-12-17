@@ -1,0 +1,80 @@
+{
+  "ui": {
+    "window-title": "Which Horror Movie should you be watching?",
+    "next": "Next",
+    "restart": "Start over",
+    "your-answers": "Your answers",
+    "result-heading": "You should be watching:",
+    "hint-single": "Choose one answer",
+    "hint-multi": "Choose one or more answers"
+  },
+  "questions": {
+    "age": {"text": "How old are you?", "options": {"under-18": "Under 18", "over-18": "Over 18"}},
+    "gender": {"text": "Are you male or female?", "options": {"female": "Female", "male": "Male"}},
+    "catholic": {"text": "Are you Catholic?", "options": {"yes": "Yes", "no": "No"}},
+    "fear": {"text": "Are you more frightened of the dead or the living?", "options": {
+      "dead": "I'm frightened of the dead.",
+      "living": "Have you seen the news lately? The living, no matter what planet they're from.",
+      "crawling-things": "Things that crawl scare me more than anything else.",
+      "devil": "I don't care as long as the devil isn't involved.",
+      "both": "I'm most afraid of anything that's a little bit of both."}},
+    "canine": {"text": "What are your feelings about dogs, hairy people, or hairy dogs?", "options": {
+      "alpo": "I poop my pants every time I smell Alpo.",
+      "dogs-ok": "Dogs and/or bearded guys are cool with me."}},
+    "environmentalist": {"text": "Are you an environmentalist?", "options": {
+      "earth-day": "Every day is Earth Day.", "moderate": "Meh. I do my part but don't go nuts."}},
+    "puberty": {"text": "Did puberty suck?", "options": {"yes": "Yes", "no": "It wasn't so bad."}},
+    "uk-trip": {"text": "If visiting the UK, which would you rather do?", "options": {
+      "london": "Piccadilly Circus, maybe an adult movie theater", "countryside": "Visit a countryside..."}},
+    "countryside": {"text": "Visit a countryside...", "options": {"castle": "castle.", "battlefield": "battlefield."}},
+    "intelligence": {"text": "Are you worried about people with higher intelligence?", "options": {
+      "yes": "Definitely. Especially when they're...", "no": "Not really. Murderous maniacs, on the other hand..."}},
+    "maniacs": {"text": "Specifically, I'm most worried...", "options": {
+      "sweaters": "of people in sweaters", "halloween-fans": "of people who take Halloween too seriously",
+      "hockey-fans": "of overzealous hockey fans", "texans": "about Texans",
+      "movie-nerds": "of movie nerds", "androgynous-children": "of vicious androgynous children"}},
+    "genius-origin": {"text": "Especially when they're...", "options": {
+      "lab": "working in a lab", "other-planet": "from another planet"}},
+    "insects": {"text": "Are you also afraid of insects?", "options": {
+      "yes": "I hate them.", "no": "Things I swat with my hand? No."}},
+    "severed-heads": {"text": "How do you feel about people having sex with severed re-animated heads?", "options": {
+      "yes": "I love seeing people do that thing you just said!", "no": "We're talking about corpses. Show a little decorum."}},
+    "circus": {"text": "Does the circus scare you?", "options": {
+      "not-scary": "Not really.", "scary": "Where clowns live? Are you crazy? No."}},
+    "legs": {"text": "How many legs scare you the most?", "options": {"eight": "Eight", "six": "Six", "other": "Other"}},
+    "cast": {"text": "I prefer films starring members of...", "options": {
+      "star-trek": "The cast of Star Trek", "roseanne": "The cast of Roseanne"}},
+    "body": {"text": "Do you care if they have a body?", "options": {
+      "yes": "Yes. Bodies are how they eat your brains.", "no": "Without a body is scarier."}},
+    "dogs-look-up": {"text": "Can dogs look up?", "options": {
+      "yes": "Yes", "mall": "What's all this talk of dogs? Let's go to the mall."}},
+    "george-scott": {"text": "Could George C. Scott protect you?", "options": {"yes": "Yes", "no": "No"}},
+    "children": {"text": "Do you like children?", "options": {
+      "no": "No", "yes": "I love the cute little buggers! Especially when they're..."}},
+    "children-age": {"text": "Especially when they're...", "options": {"babies": "babies", "grade-school": "in grade school."}},
+    "pea-soup": {"text": "Do you ever want to eat pea soup again?", "options": {
+      "love": "Yes, I love pea soup", "indifferent": "Who cares?"}},
+    "christopher-lee": {"text": "Christopher Lee is...", "options": {
+      "legend": "a legend", "dooku": "That guy who played Count Dooku"}},
+    "hippies": {"text": "Do you like hippies?", "options": {
+      "no": "No", "virginal-women": "The real terror is 19th century virginal women"}},
+    "vampires": {"text": "I prefer my vampires...", "options": {
+      "silent": "Silent", "eastern-european": "Eastern European", "beehive": "with a big beehive hairdo"}}
+  },
+  "movies": {
+    "twilight": "Twilight", "killer-nun": "Killer Nun", "slaughter-hotel": "Slaughter Hotel",
+    "wolfen": "Wolfen", "ginger-snaps": "Ginger Snaps",
+    "an-american-werewolf-in-london": "An American Werewolf in London", "the-wolf-man": "The Wolf Man",
+    "dog-soldiers": "Dog Soldiers", "a-nightmare-on-elm-street": "A Nightmare on Elm Street",
+    "halloween": "Halloween", "friday-the-13th": "Friday the 13th",
+    "the-texas-chainsaw-massacre": "The Texas Chainsaw Massacre", "scream": "Scream",
+    "sleepaway-camp": "Sleepaway Camp", "the-fly": "The Fly", "re-animator": "Re-Animator",
+    "frankenstein": "Frankenstein", "alien": "Alien", "killer-klowns-from-outer-space": "Killer Klowns from Outer Space",
+    "kingdom-of-the-spiders": "Kingdom of the Spiders", "arachnophobia": "Arachnophobia", "them": "Them!",
+    "the-human-centipede": "The Human Centipede", "shaun-of-the-dead": "Shaun of the Dead",
+    "dawn-of-the-dead": "Dawn of the Dead", "the-changeling": "The Changeling", "poltergeist": "Poltergeist",
+    "haxan": "Häxan", "rosemarys-baby": "Rosemary's Baby", "the-omen": "The Omen", "the-exorcist": "The Exorcist",
+    "dracula-ad-1972": "Dracula A.D. 1972", "the-horror-of-dracula": "The Horror of Dracula",
+    "nosferatu": "Nosferatu", "dracula-1931": "Dracula (1931)", "dracula-1992": "Dracula (1992)"
+  }
+}
